@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="AgriPilot - La plateforme SaaS pour créer des projets agricoles et d'élevage rentables au Sénégal.">
+    <meta name="keywords" content="agriculture, élevage, projet rentable, Sénégal, SaaS, AgriPilot">
+
+    <title>AgriPilot | Transformez vos projets agricoles en succès</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <!-- Font Awesome pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts pour une typographie moderne -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Chargement asynchrone des scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
+</head>
+
+<body>
+    <!-- Header -->
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-leaf"></i>
+                <span>AgriPilot</span>
+            </div>
+
+            <!-- Menu Hamburger (mobile) -->
+            <button class="hamburger" aria-label="Menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <!-- Navigation -->
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="#accueil" class="active">Accueil</a></li>
+                    <li><a href="#fonctionnalites">Fonctionnalités</a></li>
+                    <li><a href="#formulaire">Créer un projet</a></li>
+                    <li><a href="#apropos">À propos</a></li>
+                </ul>
+                <a href="#contact" class="btn-contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Créez un projet agricole ou d’élevage <span>rentable</span> en quelques clics</h1>
+                <p>AgriPilot vous guide pour choisir la meilleure option selon votre budget, votre région et votre
+                    superficie, même si vous débutez.</p>
+                <div class="hero-buttons">
+                    <a href="#formulaire" class="btn-primary">Essayer maintenant</a>
+                    <a href="#fonctionnalites" class="btn-secondary">Comment ça marche ?</a>
+                </div>
+                <div class="hero-features">
+                    <div class="feature">
+                        <i class="fas fa-seedling"></i>
+                        <p>Agriculture</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-cow"></i>
+                        <p>Élevage</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-calculator"></i>
+                        <p>Calculs automatisés</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="images/img-eleveur.jpg" alt="Projet agricole ou d'élevage au Sénégal">
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Section Fonctionnalités -->
+    <section id="fonctionnalites" class="features">
+        <div class="container">
+            <h2>Pourquoi choisir AgriPilot ?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Calculs intelligents</h3>
+                    <p>Obtenez des recommandations basées sur votre budget, votre superficie et votre région.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-money-bill-wave"></i>
+                    <h3>Estimation des bénéfices</h3>
+                    <p>Visualisez le coût, le revenu et le bénéfice estimé de votre projet.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-file-pdf"></i>
+                    <h3>Export PDF</h3>
+                    <p>Téléchargez un rapport détaillé de votre projet en un clic.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-redo"></i>
+                    <h3>Réinitialisation rapide</h3>
+                    <p>Testez plusieurs scénarios sans effort.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Formulaire -->
+    <section id="formulaire" class="form-section">
+        <div class="container">
+            <div class="form-card">
+                <h2>Créez votre projet en 3 étapes</h2>
+                <p class="form-subtitle">Remplissez les informations ci-dessous pour obtenir une recommandation
+                    personnalisée</p>
+
+                <form id="agriForm" class="modern-form">
+                    <div class="form-step active" data-step="1">
+                        <div class="form-group">
+                            <label for="type_projet">
+                                <i class="fas fa-seedling"></i>
+                                Type de projet
+                            </label>
+                            <div class="select-wrapper">
+                                <select id="type_projet" name="type_projet" required>
+                                    <option value="" disabled selected>Sélectionnez une option</option>
+                                    <option value="agriculture">Agriculture</option>
+                                    <option value="elevage">Élevage</option>
+                                </select>
+                                <i class="fas fa-chevron-down select-arrow"></i>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="region">
+                                <i class="fas fa-map-marker-alt"></i>
+                                Région
+                            </label>
+                            <div class="select-wrapper">
+                                <select id="region" name="region" required>
+                                    <option value="" disabled selected>Sélectionnez votre région</option>
+                                    <option value="Dakar">Dakar</option>
+                                    <option value="Thiès">Thiès</option>
+                                    <option value="Kaolack">Kaolack</option>
+                                    <option value="Fatick">Fatick</option>
+                                    <option value="Saint-Louis">Saint-Louis</option>
+                                    <option value="Matam">Matam</option>
+                                </select>
+                                <i class="fas fa-chevron-down select-arrow"></i>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="budget">
+                                <i class="fas fa-money-bill-wave"></i>
+                                Budget (FCFA)
+                            </label>
+                            <div class="input-with-icon">
+                                <input type="number" id="budget" name="budget" placeholder="Ex: 500000" min="10000"
+                                    required>
+                                <span class="input-icon">FCFA</span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="superficie">
+                                <i class="fas fa-ruler-combined"></i>
+                                Superficie (ha)
+                            </label>
+                            <div class="input-with-icon">
+                                <input type="number" id="superficie" name="superficie" placeholder="Ex: 0.5" step="0.1"
+                                    min="0.1" required>
+                                <span class="input-icon">ha</span>
+                            </div>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn-submit">
+                                <i class="fas fa-paper-plane"></i>
+                                Obtenir ma recommandation
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="form-illustration">
+                        <img src="images/img-formulaire.jpg" alt="Illustration projet agricole">
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Section Résultats -->
+    <section id="resultats" class="results-section">
+        <div class="container">
+            <div class="results-card">
+                <h2>Vos Résultats <span class="results-subtitle">Analyse personnalisée</span></h2>
+
+                <!-- Indicateur de chargement -->
+                <div id="loading" class="loading-overlay">
+                    <div class="spinner"></div>
+                    <p>Calcul de votre projet en cours...</p>
+                </div>
+
+                <!-- Conteneur des résultats -->
+                <div id="resultat-container" class="result-container" style="display: none;">
+
+                    <!-- Carte de résumé -->
+                    <div class="summary-card">
+                        <div class="summary-header">
+                            <i class="fas fa-chart-line"></i>
+                            <h3>Résumé du Projet</h3>
+                        </div>
+                        <div class="summary-content">
+                            <div class="result-item">
+                                <div class="result-label">Type de projet</div>
+                                <div class="result-value" id="project-type">-</div>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-label">Région</div>
+                                <div class="result-value" id="project-region">-</div>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-label">Superficie</div>
+                                <div class="result-value" id="project-area">-</div>
+                            </div>
+                            <div class="result-item">
+                                <div class="result-label">Culture/Élevage</div>
+                                <div class="result-value" id="project-culture">-</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Carte financière -->
+                    <div class="financial-card">
+                        <div class="financial-header">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <h3>Analyse Financière</h3>
+                        </div>
+                        <div class="financial-content">
+                            <div class="financial-item">
+                                <div class="financial-label">Coût estimé</div>
+                                <div class="financial-value" id="project-cost">- FCFA</div>
+                            </div>
+                            <div class="financial-item">
+                                <div class="financial-label">Revenu estimé</div>
+                                <div class="financial-value" id="project-revenue">- FCFA</div>
+                            </div>
+                            <div class="financial-item highlight">
+                                <div class="financial-label">Bénéfice net</div>
+                                <div class="financial-value" id="project-profit">- FCFA</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Graphique -->
+                    <div class="chart-container">
+                        <h3>Visualisation des Bénéfices</h3>
+                        <canvas id="beneficeChart"></canvas>
+                    </div>
+
+                    <!-- Boutons d'action -->
+                    <div class="action-buttons">
+                        <button id="exportPdf" class="btn-export">
+                            <i class="fas fa-file-pdf"></i> Exporter en PDF
+                        </button>
+                        <button id="resetBtn" class="btn-reset">
+                            <i class="fas fa-redo"></i> Nouveau calcul
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Section Témoignages (optionnelle) -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>Avis de nos utilisateurs</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <p>"Grâce à AgriPilot, j'ai pu lancer mon projet d'élevage de poulets avec un bénéfice garanti. Très
+                        satisfait !"</p>
+                    <div class="testimonial-author">
+                        <img src="images/img-mom.jpeg" alt="Utilisateur 1">
+                        <h4>Momar Diop</h4>
+                        <p>Éleveur à Thiès</p>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p>"L'outil est simple et efficace. J'ai pu comparer plusieurs cultures avant de choisir la plus
+                        rentable."</p>
+                    <div class="testimonial-author">
+                        <img src="images/img-sali.jpeg" alt="Utilisateur 2">
+                        <h4>Salimata Kane</h4>
+                        <p>Agricultrice à Kaolack</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section À propos -->
+    <section id="apropos" class="about">
+        <div class="container">
+            <h2>À propos d'AgriPilot</h2>
+            <p>AgriPilot est une plateforme SaaS conçue pour aider les agriculteurs et éleveurs sénégalais à planifier
+                et piloter leurs projets de manière intelligente et rentable. Notre mission est de rendre l'agriculture
+                et l'élevage accessibles à tous, même aux débutants.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-leaf"></i>
+                    <h3>AgriPilot</h3>
+                    <p>La solution SaaS pour des projets agricoles et d'élevage rentables.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Liens utiles</h4>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#fonctionnalites">Fonctionnalités</a></li>
+                        <li><a href="#formulaire">Créer un projet</a></li>
+                        <li><a href="#apropos">À propos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-envelope"></i> contact@agripilot.sn</p>
+                    <p><i class="fas fa-phone"></i> +221 77 800 19 00</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 AgriPilot. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Gestion du menu hamburger
+        document.addEventListener('DOMContentLoaded', function () {
+            const hamburger = document.querySelector('.hamburger');
+            const navbar = document.querySelector('.navbar');
+
+            hamburger.addEventListener('click', function () {
+                this.classList.toggle('active');
+                navbar.classList.toggle('active');
+            });
+
+            // Fermer le menu quand on clique sur un lien
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.addEventListener('click', function () {
+                    hamburger.classList.remove('active');
+                    navbar.classList.remove('active');
+                });
+            });
+
+            // Effet de scroll pour le header
+            window.addEventListener('scroll', function () {
+                const header = document.querySelector('.site-header');
+                if (window.scrollY > 50) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            });
+        });
+
+    </script>
+    <script src="chart.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

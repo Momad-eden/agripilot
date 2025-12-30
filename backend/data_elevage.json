@@ -1,0 +1,77 @@
+[
+  {
+    "elevage": "Bovins",
+    "regions": ["Kaolack", "Fatick"],
+    "budget_min": 300000,
+    "cout": 250000,
+    "nb_animaux": 5,
+    "prix_vente": 100000,
+    "plan": [
+      "Acheter les animaux",
+      "Installer le parc",
+      "Alimentation quotidienne",
+      "Vaccins et soins",
+      "Vente après croissance"
+    ]
+  },
+  {
+    "elevage": "Aviculture",
+    "regions": ["Thiès", "Kaolack"],
+    "budget_min": 150000,
+    "cout": 120000,
+    "nb_animaux": 50,
+    "prix_vente": 2000,
+    "plan": [
+      "Acheter les poussins",
+      "Installer le poulailler",
+      "Alimentation journalière",
+      "Surveillance sanitaire",
+      "Vente des poulets"
+    ]
+  },
+  {
+    "elevage": "Ovins",
+    "regions": ["Louga", "Matam"],
+    "budget_min": 200000,
+    "cout": 180000,
+    "nb_animaux": 10,
+    "prix_vente": 25000,
+    "plan": [
+      "Acheter les moutons",
+      "Préparer le parc",
+      "Alimentation et eau",
+      "Vaccination",
+      "Vente après engraissement"
+    ]
+  },
+  {
+    "elevage": "Caprins",
+    "regions": ["Saint-Louis", "Thiès"],
+    "budget_min": 150000,
+    "cout": 120000,
+    "nb_animaux": 8,
+    "prix_vente": 20000,
+    "plan": [
+      "Acheter les chèvres",
+      "Installer le parc",
+      "Alimentation et soins",
+      "Vaccination",
+      "Vente après croissance"
+    ]
+  },
+  {
+    "elevage": "Porcs",
+    "regions": ["Dakar", "Kaolack"],
+    "budget_min": 250000,
+    "cout": 200000,
+    "nb_animaux": 6,
+    "prix_vente": 50000,
+    "plan": [
+      "Acheter les porcelets",
+      "Installer l’élevage",
+      "Alimentation journalière",
+      "Surveillance sanitaire",
+      "Vente après engraissement"
+    ]
+  }
+]

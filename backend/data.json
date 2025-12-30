@@ -1,0 +1,77 @@
+[
+  {
+    "culture": "Arachide",
+    "regions": ["Kaolack", "Fatick"],
+    "budget_min": 300000,
+    "cout": 250000,
+    "rendement": 1.5,
+    "prix_marche": 400000,
+    "plan": [
+      "Préparer le sol",
+      "Semer les graines",
+      "Appliquer l’engrais",
+      "Entretenir les plants",
+      "Récolter et vendre"
+    ]
+  },
+  {
+    "culture": "Maïs",
+    "regions": ["Kaolack", "Thiès"],
+    "budget_min": 200000,
+    "cout": 180000,
+    "rendement": 1.2,
+    "prix_marche": 300000,
+    "plan": [
+      "Labourer la parcelle",
+      "Semer les graines",
+      "Irrigation et fertilisation",
+      "Désherbage",
+      "Récolter et vendre"
+    ]
+  },
+  {
+    "culture": "Mil",
+    "regions": ["Louga", "Matam"],
+    "budget_min": 150000,
+    "cout": 130000,
+    "rendement": 1.0,
+    "prix_marche": 250000,
+    "plan": [
+      "Préparer le terrain",
+      "Semer le mil",
+      "Arrosage léger",
+      "Surveiller les maladies",
+      "Récolte et commercialisation"
+    ]
+  },
+  {
+    "culture": "Riz",
+    "regions": ["Saint-Louis", "Matam"],
+    "budget_min": 400000,
+    "cout": 350000,
+    "rendement": 2.5,
+    "prix_marche": 350000,
+    "plan": [
+      "Préparer les rizières",
+      "Semer le riz",
+      "Irrigation constante",
+      "Surveiller les maladies",
+      "Récolte et vente"
+    ]
+  },
+  {
+    "culture": "Oignon",
+    "regions": ["Thiès", "Saint-Louis"],
+    "budget_min": 300000,
+    "cout": 280000,
+    "rendement": 2.0,
+    "prix_marche": 450000,
+    "plan": [
+      "Labourer le sol",
+      "Semer les bulbes",
+      "Fertilisation",
+      "Arrosage régulier",
+      "Récolter et vendre"
+    ]
+  }
+]
